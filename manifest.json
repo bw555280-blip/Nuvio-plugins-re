@@ -104,14 +104,14 @@
       ],
       "description": "CastleTV movies and shows",
       "enabled": true,
-      "filename": "providers/castletv16.js",
+      "filename": "providers/castletv17.js",
       "id": "castletv",
       "name": "CastleTV",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "version": "1.1.6"
+      "version": "1.1.7"
     },
     {
       "author": "Converted",
@@ -649,5 +649,5 @@
       "version": "1.0.7"
     }
   ],
-  "version": "1.2.322"
+  "version": "1.2.323"
 }
